@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Angelina 🤎 — Dec 20</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+
+  <nav class="top-nav">
+    <a href="index.html" class="brand">Angelina's Little World 🤎</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="her-world.html">Her World</a></li>
+      <li><a href="story.html">Soundtrack</a></li>
+      <li><a href="birthday.html" class="active">Dec 20</a></li>
+    </ul>
+  </nav>
+
+  <main class="page-wrapper">
+    <p class="eyebrow">December 20 • Final Chapter</p>
+    <h2>Happy Birthday, Angelina 🤎</h2>
+
+    <div class="quote-box" style="font-style: normal; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.05rem;">
+      <p style="margin-bottom: 1rem;">
+        There are some individuals who make ordinary days somewhat extraordinary, unknowingly.
+      </p>
+      <p style="margin-bottom: 1rem;">
+        I wish that this birthday makes you feel special because not only it is your birthday but also it is you who make you feel special due to all the things that make you unique.
+      </p>
+      <p style="margin-bottom: 1rem;">
+        Your love for reading, your favorite songs, sunflowers, your sweet tooth and all such small things that make you happy should also be celebrated.
+      </p>
+      <p style="margin-bottom: 1rem;">
+        Yes, I remember that small book festival incident in which you introduced me to <em>Warmth</em>. How funny it is that certain small incidents stay with us forever.
+      </p>
+      <p style="margin-bottom: 1rem;">
+        I wish that life always gifts you good stories to read, good songs to listen to and reasons to smile along with people who understand you and appreciate the little things in you.
+      </p>
+      <p style="margin-bottom: 1rem;">
+        Do never stop shining like the sunlight.
+      </p>
+      <p style="color: var(--gold-soft); font-family: 'Dancing Script', cursive; font-size: 1.65rem; margin-bottom: 0.4rem;">
+        Happy birthday! 🌻🤎
+      </p>
+      <p style="color: var(--text-muted); font-style: italic;">
+        Smile and keep being who you are.
+      </p>
+    </div>
+
+    <div class="btn-row">
+      <a href="journey.html" class="btn-primary">Next: A Beautiful Journey 🌻 →</a>
+      <a href="index.html" class="btn-secondary">↺ Start Over</a>
+    </div>
+  </main>
+
+  <div class="music-pill">
+    <button id="music-toggle" class="music-btn" aria-label="Play or Pause Music">▶</button>
+    <div class="music-info">
+      Can't Help Falling in Love
+      <span id="music-status">Tap to play 🤎</span>
+    </div>
+  </div>
+
+  <script src="js/scene3d.js"></script>
+  <script src="js/music.js"></script>
+  <script>
+    document.getElementById('wish-btn').addEventListener('click', () => {
+      if (typeof confetti === 'function') {
+        confetti({
+          particleCount: 110,
+          spread: 80,
+          origin: { y: 0.65 },
+          colors: ['#f4c430', '#ffdf73', '#8b5a2b', '#f8efe6']
+        });
+      }
+      const btn = document.getElementById('wish-btn');
+      btn.textContent = 'Wish Made! ✨🌻';
+    });
+  </script>
+</body>
+</html>

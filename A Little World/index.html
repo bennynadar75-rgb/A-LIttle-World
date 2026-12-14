@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Little World — Happy Birthday Angelina 🤎</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+
+  <nav class="top-nav">
+    <a href="index.html" class="brand">Angelina's Little World 🤎</a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="her-world.html">Her World</a></li>
+      <li><a href="story.html">Soundtrack</a></li>
+      <li><a href="birthday.html">Dec 20</a></li>
+    </ul>
+  </nav>
+
+  <main class="page-wrapper">
+    <p class="eyebrow">December 20 • A Birthday Keepsake</p>
+    <h1>Happy Birthday,<br />Angelina 🤎</h1>
+    <p class="lead">
+      I built this little corner of the internet just for you—filled with the warm, quiet things that make you, <em>you</em>.
+      Every detail here is something I noticed, remembered, and kept close.
+    </p>
+
+    <div class="quote-box">
+      “Imagine someone reading all my posts just to understand me and to know the things I love. That would be one of the most precious feelings ever.”
+      <br />
+      <span style="font-size: 0.9rem; color: var(--gold-soft); font-style: normal; display: inline-block; margin-top: 0.6rem;">
+        — Well, someone did. And he still remembers every single one. 🌻
+      </span>
+    </div>
+
+    <div class="btn-row">
+      <a href="her-world.html" class="btn-primary" onclick="if(window.startLittleWorldMusic) window.startLittleWorldMusic();">
+        Step Into Your Little World →
+      </a>
+      <a href="birthday.html" class="btn-secondary">Jump to Birthday Note 🕯️</a>
+    </div>
+  </main>
+
+  <div class="music-pill">
+    <button id="music-toggle" class="music-btn" aria-label="Play or Pause Music">▶</button>
+    <div class="music-info">
+      Can't Help Falling in Love
+      <span id="music-status">Tap to play 🤎</span>
+    </div>
+  </div>
+
+  <script src="js/scene3d.js"></script>
+  <script src="js/music.js"></script>
+</body>
+</html>

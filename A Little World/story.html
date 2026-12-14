@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soundtrack & Stories — Angelina 🤎</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+
+  <nav class="top-nav">
+    <a href="index.html" class="brand">Angelina's Little World 🤎</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="her-world.html">Her World</a></li>
+      <li><a href="story.html" class="active">Soundtrack</a></li>
+      <li><a href="birthday.html">Dec 20</a></li>
+    </ul>
+  </nav>
+
+  <main class="page-wrapper">
+    <p class="eyebrow">Chapter 02 • Melodies &amp; Comfort</p>
+    <h2>The Soundtrack of Your World</h2>
+    <p class="lead">
+      Some songs and stories stay with us because they feel like home.
+    </p>
+
+    <section class="vinyl-section">
+      <div id="vinyl-disc" class="vinyl-disc">
+        <div class="vinyl-center">
+          Dec 20<br />🤎
+        </div>
+      </div>
+      <div>
+        <h3 style="font-family: 'Playfair Display', serif; font-size: 1.6rem; color: var(--gold-soft); margin-bottom: 0.7rem;">
+          “Can't Help Falling in Love” &amp; Sai Abhyankar
+        </h3>
+        <p style="color: var(--text-muted); line-height: 1.75; margin-bottom: 1rem;">
+          From timeless classics like <em>Can't Help Falling in Love</em> to the soulful vibes of <strong>Sai Abhyankar</strong> (<em>Raadhima</em> &amp; his melodies)—music that makes you pause, smile, and feel everything a little deeper.
+        </p>
+        <p style="font-size: 0.9rem; color: var(--gold);">
+          Tip: Tap the play button at the bottom-right to hear the gentle melody spin with the record.
+        </p>
+      </div>
+    </section>
+
+    <div class="cards-grid">
+      <div class="card-3d">
+        <span class="card-icon">🛋️</span>
+        <h3>Chandler &amp; Monica</h3>
+        <p>
+          Best friends first, forever after. The kind of love where someone knows your coffee order, your worst jokes, and still chooses you every single day.
+        </p>
+      </div>
+
+      <div class="card-3d">
+        <span class="card-icon">✨</span>
+        <h3>Mismatched — Season 4</h3>
+        <p>
+          Two people who might seem worlds apart on paper, yet somehow every chapter brings them right back to each other.
+        </p>
+      </div>
+    </div>
+
+    <div class="btn-row">
+      <a href="her-world.html" class="btn-secondary">← Back</a>
+      <a href="birthday.html" class="btn-primary">Next: Your Birthday Note →</a>
+    </div>
+  </main>
+
+  <div class="music-pill">
+    <button id="music-toggle" class="music-btn" aria-label="Play or Pause Music">▶</button>
+    <div class="music-info">
+      Can't Help Falling in Love
+      <span id="music-status">Tap to play 🤎</span>
+    </div>
+  </div>
+
+  <script src="js/scene3d.js"></script>
+  <script src="js/music.js"></script>
+</body>
+</html>

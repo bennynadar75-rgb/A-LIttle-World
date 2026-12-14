@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Her Little World — Angelina 🤎</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+
+  <nav class="top-nav">
+    <a href="index.html" class="brand">Angelina's Little World 🤎</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="her-world.html" class="active">Her World</a></li>
+      <li><a href="story.html">Soundtrack</a></li>
+      <li><a href="birthday.html">Dec 20</a></li>
+    </ul>
+  </nav>
+
+  <main class="page-wrapper">
+    <p class="eyebrow">Chapter 01 • The Things You Love</p>
+    <h2>A Collection of Your Favorites</h2>
+    <p class="lead">
+      Move your cursor (or tilt your screen) over each card—every single one is a small piece of your world that I remembered.
+    </p>
+
+    <div class="cards-grid">
+      <div class="card-3d">
+        <span class="card-icon">🤎</span>
+        <h3>Warmth in Brown</h3>
+        <p>Your favorite color—earthy, comforting, and timeless. Just like the warmth you bring into every room.</p>
+      </div>
+
+      <div class="card-3d">
+        <span class="card-icon">🌻</span>
+        <h3>Sunflowers</h3>
+        <p>Bright, resilient, and always turning toward the light. A little reminder of how effortlessly you shine.</p>
+      </div>
+
+      <div class="card-3d">
+        <span class="card-icon">☕</span>
+        <h3>A Cup of Tea</h3>
+        <p>Quiet mornings, warm hands, and slow conversations. Nothing beats a good cup of tea at the right moment.</p>
+      </div>
+
+      <div class="card-3d">
+        <span class="card-icon">🍛</span>
+        <h3>Biryani</h3>
+        <p>The ultimate comfort food—rich, aromatic, and always worth celebrating. No birthday feast is complete without it.</p>
+      </div>
+
+      <div class="card-3d">
+        <span class="card-icon">🍬</span>
+        <h3>Kaju Katli, Laddu &amp; Gulab Jamun</h3>
+        <p>Because one sweet is never enough! A trio of classics for someone who deserves all the sweetness in life.</p>
+      </div>
+
+      <div class="card-3d">
+        <span class="card-icon">📚</span>
+        <h3>Books &amp; Novels</h3>
+        <p>Getting lost in chapters, underlining favorite lines, and living a thousand lives between the pages.</p>
+      </div>
+    </div>
+
+    <div class="btn-row">
+      <a href="index.html" class="btn-secondary">← Back</a>
+      <a href="story.html" class="btn-primary">Next: Soundtrack &amp; Stories →</a>
+    </div>
+  </main>
+
+  <div class="music-pill">
+    <button id="music-toggle" class="music-btn" aria-label="Play or Pause Music">▶</button>
+    <div class="music-info">
+      Can't Help Falling in Love
+      <span id="music-status">Tap to play 🤎</span>
+    </div>
+  </div>
+
+  <script src="js/scene3d.js"></script>
+  <script src="js/music.js"></script>
+</body>
+</html>
